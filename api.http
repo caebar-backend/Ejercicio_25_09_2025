@@ -1,0 +1,14 @@
+### HOSTING
+@host = http://localhost
+### PORT
+@port = 3000
+
+
+### VistaOrderDetails-Raiz
+GET {{host}}:{{port}}/vista/
+
+### VistaOrderDetails-Orders
+GET {{host}}:{{port}}/vista/orders/
+
+### VistaOrderDetails-Orders + OrderID
+GET {{host}}:{{port}}/vista/orders/11015
